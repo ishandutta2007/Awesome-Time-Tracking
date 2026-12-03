@@ -71,73 +71,73 @@ The global time tracking software market is estimated at **$6.66B–$6.94B in 20
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Plane](https://github.com/makeplane/plane)** [![GitHub stars](https://img.shields.io/github/stars/makeplane/plane?style=social&color=white)](https://github.com/makeplane/plane/stargazers)  
+- **[Plane](https://github.com/makeplane/plane)** [![GitHub_Stars](https://img.shields.io/github/stars/makeplane/plane?style=social&color=white)](https://github.com/makeplane/plane/stargazers)  
   Modern open-source project management and issue tracking platform supporting worklog estimates, cycle tracking, and engineering team workflows.
 
-- **[Odoo (Timesheets & Attendance Suite)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo (Timesheets & Attendance Suite)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source ERP integrating employee clock-in/out kiosks, task-level timesheets, leave management, and direct client invoicing.
 
-- **[Metabase](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   Open-source business intelligence tool for building custom utilization, overtime, and project profitability dashboards over self-hosted timesheet databases.
 
-- **[Super Productivity](https://github.com/johannesjo/super-productivity)** [![GitHub stars](https://img.shields.io/github/stars/johannesjo/super-productivity?style=social&color=white)](https://github.com/johannesjo/super-productivity/stargazers)  
+- **[Super Productivity](https://github.com/johannesjo/super-productivity)** [![GitHub_Stars](https://img.shields.io/github/stars/johannesjo/super-productivity?style=social&color=white)](https://github.com/johannesjo/super-productivity/stargazers)  
   Open-source to-do list, time tracker, and personal planner with deep integrations for Jira, GitHub, GitLab, and calendar timeboxing.
 
-- **[ActivityWatch](https://github.com/ActivityWatch/activitywatch)** [![GitHub stars](https://img.shields.io/github/stars/ActivityWatch/activitywatch?style=social&color=white)](https://github.com/ActivityWatch/activitywatch/stargazers)  
+- **[ActivityWatch](https://github.com/ActivityWatch/activitywatch)** [![GitHub_Stars](https://img.shields.io/github/stars/ActivityWatch/activitywatch?style=social&color=white)](https://github.com/ActivityWatch/activitywatch/stargazers)  
   Privacy-first, cross-platform automated time tracker that locally records active applications, window titles, and browser tabs without cloud lock-in.
 
-- **[OpenProject](https://github.com/opf/openproject)** [![GitHub stars](https://img.shields.io/github/stars/opf/openproject?style=social&color=white)](https://github.com/opf/openproject/stargazers)  
+- **[OpenProject](https://github.com/opf/openproject)** [![GitHub_Stars](https://img.shields.io/github/stars/opf/openproject?style=social&color=white)](https://github.com/opf/openproject/stargazers)  
   Enterprise open-source project management platform with integrated work-package time logging, cost reporting, and budget tracking.
 
-- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub_Stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
   Open-source invoicing and client billing suite featuring built-in task timers, project time logging, and one-click conversion of tracked hours into invoices.
 
-- **[Frappe HR (ERPNext Timesheets)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR (ERPNext Timesheets)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   Open-source HR and ERP platform supporting shift attendance, biometric device sync, project timesheets, and automated salary slip generation.
 
-- **[Solidtime](https://github.com/solidtime-io/solidtime)** [![GitHub stars](https://img.shields.io/github/stars/solidtime-io/solidtime?style=social&color=white)](https://github.com/solidtime-io/solidtime/stargazers)  
+- **[Solidtime](https://github.com/solidtime-io/solidtime)** [![GitHub_Stars](https://img.shields.io/github/stars/solidtime-io/solidtime?style=social&color=white)](https://github.com/solidtime-io/solidtime/stargazers)  
   Modern, sleek open-source time tracker built with Laravel and Vue/TypeScript offering project tracking, billable rates, team workspaces, and Toggl-like UX.
 
-- **[Redmine](https://github.com/redmine/redmine)** [![GitHub stars](https://img.shields.io/github/stars/redmine/redmine?style=social&color=white)](https://github.com/redmine/redmine/stargazers)  
+- **[Redmine](https://github.com/redmine/redmine)** [![GitHub_Stars](https://img.shields.io/github/stars/redmine/redmine?style=social&color=white)](https://github.com/redmine/redmine/stargazers)  
   Classic open-source issue tracking with built-in per-issue time entries and role-based billing reports.
 
-- **[Kimai](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+- **[Kimai](https://github.com/kimai/kimai)** [![GitHub_Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
   Leading open-source web-based time-tracking platform for teams and freelancers featuring multi-user roles, customer/project billing, expenses, and REST APIs.
 
-- **[Wakapi (WakaTime)](https://github.com/muety/wakapi)** [![GitHub stars](https://img.shields.io/github/stars/muety/wakapi?style=social&color=white)](https://github.com/muety/wakapi/stargazers)  
+- **[Wakapi (WakaTime)](https://github.com/muety/wakapi)** [![GitHub_Stars](https://img.shields.io/github/stars/muety/wakapi?style=social&color=white)](https://github.com/muety/wakapi/stargazers)  
   Open-source, self-hosted backend compatible with WakaTime IDE plugins for automatically tracking coding hours across languages, editors, and Git repositories.
 
-- **[TimeTagger](https://github.com/almarklein/timetagger)** [![GitHub stars](https://img.shields.io/github/stars/almarklein/timetagger?style=social&color=white)](https://github.com/almarklein/timetagger/stargazers)  
+- **[TimeTagger](https://github.com/almarklein/timetagger)** [![GitHub_Stars](https://img.shields.io/github/stars/almarklein/timetagger?style=social&color=white)](https://github.com/almarklein/timetagger/stargazers)  
   Open-source, self-hosted time tracker featuring an interactive timeline UI, tag-based filtering, Pomodoro timer, and local-first offline support.
 
-- **[Timewarrior](https://github.com/GothenburgBitFactory/timewarrior)** [![GitHub stars](https://img.shields.io/github/stars/GothenburgBitFactory/timewarrior?style=social&color=white)](https://github.com/GothenburgBitFactory/timewarrior/stargazers)  
+- **[Timewarrior](https://github.com/GothenburgBitFactory/timewarrior)** [![GitHub_Stars](https://img.shields.io/github/stars/GothenburgBitFactory/timewarrior?style=social&color=white)](https://github.com/GothenburgBitFactory/timewarrior/stargazers)  
   Fast, open-source command-line time tracking utility with rich tag filtering, interval editing, and detailed terminal reports for developers.
 
-- **[Traggo](https://github.com/traggo/server)** [![GitHub stars](https://img.shields.io/github/stars/traggo/server?style=social&color=white)](https://github.com/traggo/server/stargazers)  
+- **[Traggo](https://github.com/traggo/server)** [![GitHub_Stars](https://img.shields.io/github/stars/traggo/server?style=social&color=white)](https://github.com/traggo/server/stargazers)  
   Tag-based, self-hosted open-source time tracking server that replaces rigid project hierarchies with flexible key-value tags and visual dashboards.
 
-- **[Horilla](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+- **[Horilla](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
   Open-source Django HRMS including employee check-in/out attendance tracking, work-type logs, overtime calculation, and payroll integration.
 
-- **[Timetrap](https://github.com/samg/timetrap)** [![GitHub stars](https://img.shields.io/github/stars/samg/timetrap?style=social&color=white)](https://github.com/samg/timetrap/stargazers)  
+- **[Timetrap](https://github.com/samg/timetrap)** [![GitHub_Stars](https://img.shields.io/github/stars/samg/timetrap?style=social&color=white)](https://github.com/samg/timetrap/stargazers)  
   Simple, extensible command-line time tracker written in Ruby with SQLite storage and pluggable output formatters.
 
-- **[Project Hamster](https://github.com/projecthamster/hamster)** [![GitHub stars](https://img.shields.io/github/stars/projecthamster/hamster?style=social&color=white)](https://github.com/projecthamster/hamster/stargazers)  
+- **[Project Hamster](https://github.com/projecthamster/hamster)** [![GitHub_Stars](https://img.shields.io/github/stars/projecthamster/hamster?style=social&color=white)](https://github.com/projecthamster/hamster/stargazers)  
   Classic open-source desktop time tracking utility for Linux/GNOME with activity tagging, idle detection, and visual statistics.
 
-- **[TimeOff.Management](https://github.com/timeoff-management/timeoff-management-application)** [![GitHub stars](https://img.shields.io/github/stars/timeoff-management/timeoff-management-application?style=social&color=white)](https://github.com/timeoff-management/timeoff-management-application/stargazers)  
+- **[TimeOff.Management](https://github.com/timeoff-management/timeoff-management-application)** [![GitHub_Stars](https://img.shields.io/github/stars/timeoff-management/timeoff-management-application?style=social&color=white)](https://github.com/timeoff-management/timeoff-management-application/stargazers)  
   Dedicated open-source employee PTO, vacation, and absence tracking alongside work hours.
 
-- **[Bartib](https://github.com/nikolassv/bartib)** [![GitHub stars](https://img.shields.io/github/stars/nikolassv/bartib?style=social&color=white)](https://github.com/nikolassv/bartib/stargazers)  
+- **[Bartib](https://github.com/nikolassv/bartib)** [![GitHub_Stars](https://img.shields.io/github/stars/nikolassv/bartib?style=social&color=white)](https://github.com/nikolassv/bartib/stargazers)  
   Simple, fast command-line time tracker written in Rust storing human-readable plain-text activity logs for easy Git syncing and scripting.
 
-- **[Anuko Time Tracker](https://github.com/anuko/timetracker)** [![GitHub stars](https://img.shields.io/github/stars/anuko/timetracker?style=social&color=white)](https://github.com/anuko/timetracker/stargazers)  
+- **[Anuko Time Tracker](https://github.com/anuko/timetracker)** [![GitHub_Stars](https://img.shields.io/github/stars/anuko/timetracker?style=social&color=white)](https://github.com/anuko/timetracker/stargazers)  
   Established open-source web-based time-tracking system for teams featuring client/project hierarchy, monthly quotas, expenses, and invoicing.
 
-- **[Baralga](https://github.com/Baralga/Baralga)** [![GitHub stars](https://img.shields.io/github/stars/Baralga/Baralga?style=social&color=white)](https://github.com/Baralga/Baralga/stargazers)  
+- **[Baralga](https://github.com/Baralga/Baralga)** [![GitHub_Stars](https://img.shields.io/github/stars/Baralga/Baralga?style=social&color=white)](https://github.com/Baralga/Baralga/stargazers)  
   Lightweight open-source time tracking tool available as both a desktop app and self-hosted web server for simple project hour logging and CSV/Excel exports.
 
-- **[Kapow](https://github.com/gottcode/kapow)** [![GitHub stars](https://img.shields.io/github/stars/gottcode/kapow?style=social&color=white)](https://github.com/gottcode/kapow/stargazers)  
+- **[Kapow](https://github.com/gottcode/kapow)** [![GitHub_Stars](https://img.shields.io/github/stars/gottcode/kapow?style=social&color=white)](https://github.com/gottcode/kapow/stargazers)  
   Lightweight open-source punch-clock desktop time tracker designed for freelancers to log billable sessions and generate printable reports.
 
 **Frameworks for building custom systems**: Combine **Kimai** or **Solidtime** (team web timesheets & billing), **ActivityWatch** or **Wakapi** (automated desktop/IDE activity capture), **Frappe HR** (payroll & attendance sync), and **Invoice Ninja** (automated client billing) for a complete open-source Time Tracking ecosystem.
