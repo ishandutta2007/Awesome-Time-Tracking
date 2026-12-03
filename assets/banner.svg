@@ -1,0 +1,90 @@
+<svg width="1200" height="260" viewBox="0 0 1200 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="50%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="pillGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="260" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Grid -->
+  <g stroke="#334155" stroke-opacity="0.22" stroke-width="1">
+    <line x1="0" y1="65" x2="1200" y2="65"/>
+    <line x1="0" y1="130" x2="1200" y2="130"/>
+    <line x1="0" y1="195" x2="1200" y2="195"/>
+    <line x1="240" y1="0" x2="240" y2="260"/>
+    <line x1="480" y1="0" x2="480" y2="260"/>
+    <line x1="720" y1="0" x2="720" y2="260"/>
+    <line x1="960" y1="0" x2="960" y2="260"/>
+  </g>
+
+  <!-- Background Animated Floating Time-Block Pills (kept behind text) -->
+  <g opacity="0.75">
+    <rect x="860" y="34" width="220" height="34" rx="17" fill="url(#pillGrad)" stroke="#38BDF8" stroke-opacity="0.3">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 12,-4; 0,0" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <text x="882" y="56" fill="#7DD3FC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600">
+      ⏱ 02:45:18 • Billable Sprint
+      <animateTransform attributeName="transform" type="translate" values="0,0; 12,-4; 0,0" dur="6s" repeatCount="indefinite"/>
+    </text>
+
+    <rect x="910" y="188" width="210" height="34" rx="17" fill="url(#pillGrad)" stroke="#818CF8" stroke-opacity="0.3">
+      <animateTransform attributeName="transform" type="translate" values="0,0; -10,4; 0,0" dur="7s" repeatCount="indefinite"/>
+    </rect>
+    <text x="932" y="210" fill="#A5B4FC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600">
+      📊 94% Team Utilization
+      <animateTransform attributeName="transform" type="translate" values="0,0; -10,4; 0,0" dur="7s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <!-- Animated Clock / Timer Ring on Right -->
+  <g transform="translate(1055, 130)">
+    <circle r="48" stroke="#1E293B" stroke-width="6" fill="#0F172A" fill-opacity="0.65"/>
+    <circle r="48" stroke="url(#accentGrad)" stroke-width="6" stroke-dasharray="220 302" stroke-linecap="round" fill="none">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <line x1="0" y1="0" x2="0" y2="-26" stroke="#38BDF8" stroke-width="3" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"/>
+    </line>
+    <line x1="0" y1="0" x2="18" y2="0" stroke="#A5B4FC" stroke-width="3" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="48s" repeatCount="indefinite"/>
+    </line>
+    <circle r="4" fill="#F8FAFC"/>
+  </g>
+
+  <!-- Foreground Title & Subtitle (always on top, unobstructed) -->
+  <g>
+    <!-- Live Status Pill -->
+    <rect x="64" y="54" width="168" height="26" rx="13" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <circle cx="82" cy="67" r="4.5" fill="#22C55E">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="95" y="71" fill="#E2E8F0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.5">
+      CURATED ECOSYSTEM
+    </text>
+
+    <!-- Main Title -->
+    <text x="64" y="132" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.5">
+      Awesome Time Tracking
+    </text>
+
+    <!-- Subtitle -->
+    <text x="64" y="170" fill="#CBD5E1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" font-weight="400">
+      Top SaaS Platforms &amp; Open-Source GitHub Projects for Timesheets, Billing &amp; Activity Logging
+    </text>
+
+    <!-- Accent Bar -->
+    <rect x="64" y="194" width="140" height="4" rx="2" fill="url(#accentGrad)"/>
+  </g>
+</svg>
